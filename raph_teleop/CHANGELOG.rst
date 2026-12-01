@@ -2,8 +2,8 @@
 Changelog for package raph_teleop
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+1.2.0 (2026-12-01)
+------------------
 * feat: Make raph_teleop parameters dynamic, add jerk parameter (`#17 <https://github.com/Rapha-Rover/rapha_common/issues/17>`_)
 * Contributors: Błażej Sowa
 

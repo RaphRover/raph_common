@@ -2,8 +2,8 @@
 Changelog for package raph_interfaces
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+1.2.0 (2026-12-01)
+------------------
 * fix: Rename ApplyNamespace service to ApplyTfFramePrefix (`#21 <https://github.com/Rapha-Rover/rapha_common/issues/21>`_)
 * feat: Add ApplyNamespace service definition (`#20 <https://github.com/Rapha-Rover/rapha_common/issues/20>`_)
 * feat: Add communication fault to MotorDiagnostics message (`#18 <https://github.com/Rapha-Rover/rapha_common/issues/18>`_)
