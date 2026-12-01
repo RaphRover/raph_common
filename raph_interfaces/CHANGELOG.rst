@@ -2,6 +2,14 @@
 Changelog for package raph_interfaces
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+* fix: Rename ApplyNamespace service to ApplyTfFramePrefix (`#21 <https://github.com/Rapha-Rover/rapha_common/issues/21>`_)
+* feat: Add ApplyNamespace service definition (`#20 <https://github.com/Rapha-Rover/rapha_common/issues/20>`_)
+* feat: Add communication fault to MotorDiagnostics message (`#18 <https://github.com/Rapha-Rover/rapha_common/issues/18>`_)
+* fix: Change motor order comment in MotorDiagnostics message (`#19 <https://github.com/Rapha-Rover/rapha_common/issues/19>`_)
+* Contributors: Jan Hernas
+
 1.1.0 (2026-03-25)
 ------------------
 * feat: Add interfaces for steering individual motors (`#15 <https://github.com/Rapha-Rover/rapha_common/issues/15>`_)
