@@ -398,8 +398,8 @@
         <camera name="oak_rgb">
           <horizontal_fov>1.204</horizontal_fov>
           <image>
-            <width>1920</width>
-            <height>1080</height>
+            <width>1344</width>
+            <height>1008</height>
             <format>R8G8B8</format>
           </image>
           <clip>
@@ -413,7 +413,7 @@
           </noise>
         </camera>
         <always_on>1</always_on>
-        <update_rate>30</update_rate>
+        <update_rate>15</update_rate>
         <visualize>true</visualize>
         <topic>${link_prefix}oak/rgb/image_raw</topic>
         <gz_frame_id>${link_prefix}oak_rgb_camera_optical_frame</gz_frame_id>
@@ -427,7 +427,7 @@
           <horizontal_fov>1.204</horizontal_fov>
           <image>
             <width>1280</width>
-            <height>720</height>
+            <height>800</height>
             <format>R_FLOAT32</format>
           </image>
           <clip>
@@ -441,7 +441,7 @@
           </noise>
         </camera>
         <always_on>1</always_on>
-        <update_rate>15</update_rate>
+        <update_rate>10</update_rate>
         <visualize>true</visualize>
         <topic>${link_prefix}oak/stereo/image_raw</topic>
         <gz_frame_id>${link_prefix}oak_stereo_camera_optical_frame</gz_frame_id>
